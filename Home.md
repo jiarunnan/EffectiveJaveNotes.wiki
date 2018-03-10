@@ -1,2 +1,6 @@
-Welcome to the EffectiveJaveNotes wiki!
-#Effective Java Notes
+# EffectiveJaveNotes
+## Notes
+1. Consider static factory methods instead of constructors.<br>
+
+## Reference 
+## Additional Materials
